@@ -898,3 +898,9 @@ Reviewed LSTM vanishing gradient problem — why gating mechanisms solve it.
 Studied cache-oblivious algorithms and their impact on branch predictor performance.
 
 ---
+
+## November 28, 2026 — Low-Latency C++
+
+Studied cache-oblivious algorithms and their impact on branch predictor performance.
+
+---
