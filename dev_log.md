@@ -910,3 +910,9 @@ Studied cache-oblivious algorithms and their impact on branch predictor performa
 Reviewed LangGraph state machine patterns for orchestrating parallel agent branches.
 
 ---
+
+## December 01, 2026 — Quant & DeFi
+
+Studied Black-Scholes Greeks — delta hedging and gamma scalping intuition.
+
+---
