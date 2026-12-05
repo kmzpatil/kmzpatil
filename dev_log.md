@@ -928,3 +928,9 @@ Studied multi-tenant RBAC patterns with row-level security in PostgreSQL.
 Studied Optuna TPE sampler — how it models hyperparameter distributions.
 
 ---
+
+## December 05, 2026 — Competitive Programming
+
+Reviewed Knuth-Yao DP optimization for convex cost functions.
+
+---
