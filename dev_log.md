@@ -934,3 +934,9 @@ Studied Optuna TPE sampler — how it models hyperparameter distributions.
 Reviewed Knuth-Yao DP optimization for convex cost functions.
 
 ---
+
+## December 06, 2026 — AI & Multi-Agent Systems
+
+Explored multi-head attention complexity trade-offs in transformer inference.
+
+---
