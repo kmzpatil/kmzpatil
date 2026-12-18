@@ -1012,3 +1012,9 @@ Worked through a flow network problem using Dinic's algorithm with BFS layering.
 Worked through a flow network problem using Dinic's algorithm with BFS layering.
 
 ---
+
+## December 18, 2026 — AI & Multi-Agent Systems
+
+Analyzed Groq's LPU architecture and why it achieves lower token latency than GPUs.
+
+---
