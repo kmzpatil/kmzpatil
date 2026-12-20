@@ -1024,3 +1024,9 @@ Analyzed Groq's LPU architecture and why it achieves lower token latency than GP
 Explored Bellman-Ford on exchange rate graphs for detecting arbitrage cycles.
 
 ---
+
+## December 20, 2026 — Full Stack Engineering
+
+Analyzed JWT vs session token security — refresh token rotation best practices.
+
+---
