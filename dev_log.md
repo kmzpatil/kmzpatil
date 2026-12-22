@@ -1030,3 +1030,9 @@ Explored Bellman-Ford on exchange rate graphs for detecting arbitrage cycles.
 Analyzed JWT vs session token security — refresh token rotation best practices.
 
 ---
+
+## December 22, 2026 — Low-Latency C++
+
+Read about DPDK (Data Plane Development Kit) for kernel-bypass networking in HFT.
+
+---
