@@ -1036,3 +1036,9 @@ Analyzed JWT vs session token security — refresh token rotation best practices
 Read about DPDK (Data Plane Development Kit) for kernel-bypass networking in HFT.
 
 ---
+
+## December 22, 2026 — Low-Latency C++
+
+Read about DPDK (Data Plane Development Kit) for kernel-bypass networking in HFT.
+
+---
