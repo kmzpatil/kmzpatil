@@ -1096,3 +1096,9 @@ Reviewed KV-cache eviction policies in vLLM for high-throughput LLM serving.
 Studied pairs trading using Ornstein-Uhlenbeck mean-reversion process.
 
 ---
+
+## January 01, 2027 — Low-Latency C++
+
+Analyzed false sharing in multithreaded order books — padding structs to 64-byte alignment.
+
+---
